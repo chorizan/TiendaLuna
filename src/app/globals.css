@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rosa-pastel: #fce7f3;
+  --color-rosa-empolvado: #f8bbd9;
+  --color-rosa-vintage: #e8afc5;
+  --color-blanco-puro: #ffffff;
+  --color-blanco-marfil: #fffdf8;
+  --color-gris-perla: #ededed;
+  --color-champagne: #f5e8d3;
+  --color-dorado-suave: #d8b97a;
+
+  --font-display: var(--font-playfair), "Playfair Display", "Cormorant Garamond", serif;
+  --font-sans: var(--font-poppins), "Poppins", "Inter", sans-serif;
+
+  --shadow-soft: 0 4px 24px rgba(232, 175, 197, 0.12);
+  --shadow-medium: 0 8px 32px rgba(232, 175, 197, 0.18);
+  --shadow-glass: 0 8px 32px rgba(255, 255, 255, 0.25);
+
+  --animate-fade-in: fade-in 0.6s ease-out forwards;
+  --animate-slide-up: slide-up 0.5s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-blanco-marfil);
+  color: #4a4a4a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  color: #2d2d2d;
+}
+
+::selection {
+  background-color: var(--color-rosa-pastel);
+  color: #2d2d2d;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-gris-perla) 25%,
+    var(--color-rosa-pastel) 50%,
+    var(--color-gris-perla) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-blanco-marfil);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rosa-vintage);
+  border-radius: 3px;
+}
+
+/* Ripple effect */
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 10%, transparent 10%);
+  transform: scale(10);
+  opacity: 0;
+  transition: transform 0.5s, opacity 0.5s;
+  pointer-events: none;
+}
+
+.ripple:active::after {
+  transform: scale(0);
+  opacity: 1;
+  transition: 0s;
+}

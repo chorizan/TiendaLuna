@@ -1,0 +1,60 @@
+import type { Category } from "@/types";
+
+export const categories: Category[] = [
+  {
+    id: "1",
+    slug: "regalos",
+    name: "Regalos",
+    description: "Detalles únicos para momentos especiales",
+    image: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800&q=80",
+    productCount: 24,
+  },
+  {
+    id: "2",
+    slug: "decoracion",
+    name: "Decoración",
+    description: "Piezas que transforman espacios con elegancia",
+    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+    productCount: 18,
+  },
+  {
+    id: "3",
+    slug: "accesorios",
+    name: "Accesorios",
+    description: "Complementos refinados para tu estilo",
+    image: "https://images.unsplash.com/photo-1492707892479-7bcff78f0e33?w=800&q=80",
+    productCount: 32,
+  },
+  {
+    id: "4",
+    slug: "belleza",
+    name: "Belleza",
+    description: "Rituales de belleza con esencia artesanal",
+    image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+    productCount: 15,
+  },
+  {
+    id: "5",
+    slug: "hogar",
+    name: "Hogar",
+    description: "Confort y sofisticación para tu refugio",
+    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+    productCount: 21,
+  },
+  {
+    id: "6",
+    slug: "colecciones-especiales",
+    name: "Colecciones Especiales",
+    description: "Ediciones curadas con alma propia",
+    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+    productCount: 12,
+  },
+  {
+    id: "7",
+    slug: "ediciones-limitadas",
+    name: "Ediciones Limitadas",
+    description: "Piezas exclusivas en cantidades reducidas",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    productCount: 8,
+  },
+];
